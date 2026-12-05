@@ -46,10 +46,6 @@
 
 ![Most used languages](./metrics/languages.svg)
 
-## Recent activity 🕒
-
-![Recent activity](./metrics/activity.svg)
-
 ## Support ☕
 
 <a href="https://www.buymeacoffee.com/rizqyfahmi"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy me a coffee" /></a>
