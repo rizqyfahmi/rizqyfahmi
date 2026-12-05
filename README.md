@@ -4,7 +4,7 @@
 
 
 ![](https://komarev.com/ghpvc/?username=rizqyfahmi&color=brightgreen)<br/><br/>
-[![trophy](https://github-profile-trophy.vercel.app/?username=rizqyfahmi&theme=gitdimmed&no-frame=true&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+![Achievements](./metrics/achievements.svg)
 
 ## Skills 🚀
 <p align="center">
@@ -22,13 +22,13 @@
 
 ## Github stats ⚡
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=rizqyfahmi&theme=gruvbox&hide_border=true)](https://git.io/streak-stats)<br/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=rizqyfahmi&theme=gruvbox&hide_border=true)](https://git.io/streak-stats)<br/>
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=rizqyfahmi&theme=gruvbox&hide_title=true&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)<br/>
+![GitHub stats](./metrics/stats.svg)<br/>
 
 ## Most used languages 📈
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rizqyfahmi&theme=gruvbox&layout=compact&hide_title=true&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+![Most used languages](./metrics/languages.svg)
 
 ## Support ☕
 <p><a href="https://www.buymeacoffee.com/rizqyfahmi"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/rizqyfahmi" /></a></p>
