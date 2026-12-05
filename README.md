@@ -4,7 +4,7 @@
 
 
 ![](https://komarev.com/ghpvc/?username=rizqyfahmi&color=brightgreen)<br/><br/>
-![Achievements](./metrics/achievements.svg)
+![Trophy](./metrics/trophy.svg)
 
 ## Skills 🚀
 <p align="center">
