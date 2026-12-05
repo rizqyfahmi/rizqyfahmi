@@ -24,7 +24,7 @@ jobs:
     environment: master
     steps:
       - name: Trophy (achievements)
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@master
         with:
           filename: metrics/achievements.svg
           token: ${{ secrets.METRICS_TOKEN }}
