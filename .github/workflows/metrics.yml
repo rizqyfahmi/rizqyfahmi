@@ -65,7 +65,7 @@ jobs:
           plugin_languages_ignored: html, css, scss, dockerfile, makefile, shell
 
       - name: Recent activity
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@master
         with:
           filename: metrics/activity.svg
           token: ${{ secrets.METRICS_TOKEN }}
@@ -75,5 +75,5 @@ jobs:
           plugin_activity: yes
           plugin_activity_limit: 5
           plugin_activity_days: 30
-          plugin_activity_filter: all
+          plugin_activity_filter: push, pr, issue, release, fork, star, ref/create
           plugin_activity_visibility: public
